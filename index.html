@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Riska Lestari! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-bg" id="floatingBg" aria-hidden="true"></div>
+
+  <div class="python-sun-wrap" aria-label="Matahari bergerak">
+    <img src="sun_motion.svg" alt="Matahari Bergerak Python" class="python-sun-img" />
+  </div>
+
+  <div class="top-utility-bar">
+    <button type="button" class="pill-btn music-btn" id="musicBtn">▶️ Lanjut · Count on Me</button>
+    <button type="button" class="pill-btn soft-btn" data-jump="emotSection">🥺 Emot Capek</button>
+    <button type="button" class="pill-btn soft-btn" data-jump="cakeSection">🎂 Kue 5 Tingkat</button>
+    <button type="button" class="pill-btn soft-btn" data-jump="photoSection">📸 3 Foto</button>
+    <button type="button" class="pill-btn soft-btn" data-jump="quotesSection">💌 Quotes</button>
+  </div>
+
+  <!-- Halaman Pembuka -->
+  <section class="page" id="heroPage">
+    <div class="scrapbook-card">
+      <span class="ribbon-badge">✨ Sweet Birthday Wonderland 🎀</span>
+      <h1 class="playful-title">Happy Birthday, Riska Lestari! 🎂</h1>
+      <p class="subtitle" id="heroTypeText"></p>
+
+      <!-- Karakter Berlari Maju Mengejar Karir -->
+      <div class="career-track-box">
+        <div class="career-runner" id="careerRunner">
+          <span class="runner-char">🏃‍♀️💼</span>
+          <span class="runner-wind">💨✨</span>
+        </div>
+        <div class="track-line"></div>
+        <p class="track-caption">Riska lagi ngejar karir dan mimpi terus maju ke depan 💖</p>
+      </div>
+
+      <button type="button" class="btn-wonderland primary-cta" id="openGiftBtn">
+        🎁 Buka Kejutanmu!
+      </button>
+    </div>
+  </section>
+
+  <!-- Konten Kejutan -->
+  <main class="wonderland-main hidden" id="wonderlandMain">
+
+    <!-- 1. Emot Saat Lagi Capek -->
+    <section class="wonderland-section card-surface" id="emotSection">
+      <span class="tag-pill pink-tag">🥺 Emot Saat Lagi Capek</span>
+      <h2 class="playful-heading">Tekan Emot yang Lagi Relate Sama Kamu, Riska</h2>
+      <p class="section-sub">Setiap emot punya pelukan kata perjuangan buat nemenin capekmu hari ini.</p>
+
+      <div class="emot-row" id="emotRow">
+        <button type="button" class="emot-btn" data-emot="tired">😮‍💨<span>Capek Banget</span></button>
+        <button type="button" class="emot-btn" data-emot="overwhelmed">🥺<span>Beban Numput</span></button>
+        <button type="button" class="emot-btn" data-emot="sleepy">😪<span>Ngantuk dan Letih</span></button>
+        <button type="button" class="emot-btn" data-emot="doubt">🌧️<span>Sempat Ragu</span></button>
+        <button type="button" class="emot-btn" data-emot="hopeful">🌱<span>Butuh Dikuatin</span></button>
+      </div>
+
+      <div class="typed-quote-panel">
+        <p class="typed-output" id="emotQuoteOutput">Pilih salah satu emot di atas ya, Riska...</p>
+      </div>
+    </section>
+
+    <!-- 2. Kue Ulang Tahun 5 Tingkat Polos Ilustrasi Cute + Tiup Lilin + Say Hi -->
+    <section class="wonderland-section card-surface" id="cakeSection">
+      <span class="tag-pill lavender-tag">🎂 Kue Ulang Tahun 5 Tingkat</span>
+      <h2 class="playful-heading">Tiup 5 Lilinnya, Riska!</h2>
+
+      <div class="cake-five-stack" id="cakeStack">
+        <div class="candles-bar" id="candlesBar">
+          <span class="candle-stick"><i class="candle-flame"></i></span>
+          <span class="candle-stick"><i class="candle-flame"></i></span>
+          <span class="candle-stick"><i class="candle-flame"></i></span>
+          <span class="candle-stick"><i class="candle-flame"></i></span>
+          <span class="candle-stick"><i class="candle-flame"></i></span>
+        </div>
+        <div class="cake-level lv-5"><span class="cake-dot">🍓</span><span class="cake-dot">✨</span><span class="cake-dot">🍓</span></div>
+        <div class="cake-level lv-4"><span class="cake-dot">🌸</span><span class="cake-dot">🤍</span><span class="cake-dot">🌸</span></div>
+        <div class="cake-level lv-3"><span class="cake-dot">💖</span><span class="cake-dot">✨</span><span class="cake-dot">💖</span></div>
+        <div class="cake-level lv-2"><span class="cake-dot">🎀</span><span class="cake-dot">🤍</span><span class="cake-dot">🎀</span></div>
+        <div class="cake-level lv-1"><span class="cake-dot">🍓</span><span class="cake-dot">💖</span><span class="cake-dot">🍓</span></div>
+        <div class="cake-base-plate"></div>
+      </div>
+
+      <button type="button" class="btn-wonderland primary-cta" id="blowCandleBtn">
+        🕯️ Tiup Lilin
+      </button>
+
+      <div class="say-hi-box hidden" id="sayHiBox">
+        <button type="button" class="say-hi-trigger" id="sayHiBtn">
+          <span class="say-hi-avatar">🙋‍♀️💖</span>
+          <span class="say-hi-bubble">Say Hi ke Riska! Tekan di sini buat ke slide foto ✨</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. 3 Foto Ditutup Sampul Manis -->
+    <section class="wonderland-section card-surface" id="photoSection">
+      <span class="tag-pill peach-tag">🎀 3 Foto Bersampul Manis</span>
+      <h2 class="playful-heading">Buka Sampul Kenangan Riska</h2>
+      <p class="section-sub">Tekan sampul manisnya untuk memunculkan foto dan quote.</p>
+
+      <div class="covered-photos-grid">
+        <button type="button" class="cover-card"
+          data-photo="riska1.jpg.jpeg"
+          data-title="Sampul 1 · Riska Lestari 💖"
+          data-quote="Riska, di balik setiap hari yang sibuk dan melelahkan, senyummu selalu punya cara sendiri buat menenangkan.">
+          <div class="sweet-cover">
+            <span class="cover-ribbon">🎀</span>
+            <strong>Sampul Manis 1</strong>
+            <small>Tekan untuk buka foto</small>
+          </div>
+        </button>
+
+        <button type="button" class="cover-card"
+          data-photo="riska2.jpg.jpeg"
+          data-title="Sampul 2 · Riska Lestari 🌸"
+          data-quote="Nggak apa apa kalau jalannya pelan, Riska. Yang penting kamu nggak berhenti melangkah ke arah yang bikin hatimu tenang.">
+          <div class="sweet-cover">
+            <span class="cover-ribbon">🌸</span>
+            <strong>Sampul Manis 2</strong>
+            <small>Tekan untuk buka foto</small>
+          </div>
+        </button>
+
+        <button type="button" class="cover-card"
+          data-photo="riska3.jpg.jpeg"
+          data-title="Sampul 3 · Riska Lestari 💕"
+          data-quote="Happy birthday, Riska Lestari. Semoga setiap lelahmu dibalas dengan kabar baik dan pelukan hangat yang layak kamu terima.">
+          <div class="sweet-cover">
+            <span class="cover-ribbon">💖</span>
+            <strong>Sampul Manis 3</strong>
+            <small>Tekan untuk buka foto</small>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. Quotes Penyemangat Hari -->
+    <section class="wonderland-section card-surface" id="quotesSection">
+      <span class="tag-pill pink-tag">💌 Quotes Penyemangat Hari</span>
+      <h2 class="playful-heading">Kata Kata Buat Riska Saat Menjalani Hari</h2>
+      <p class="section-sub">Diketik perlahan biar makin terasa feel nya.</p>
+
+      <div class="typed-quote-panel big-panel">
+        <p class="typed-output" id="dailyQuoteOutput"></p>
+      </div>
+
+      <div class="quote-nav-row">
+        <button type="button" class="pill-btn soft-btn" id="prevDailyQuoteBtn">← Sebelumnya</button>
+        <button type="button" class="btn-wonderland primary-cta" id="nextDailyQuoteBtn">✨ Quote Berikutnya</button>
+      </div>
+    </section>
+
+    <footer class="wonderland-footer final-card">
+      <p>Dibuat dengan 💖 untuk <strong>Riska Lestari</strong></p>
+    </footer>
+  </main>
+
+  <div class="lightbox-modal hidden" id="photoPopupModal" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+      <button type="button" class="lightbox-close" id="closePhotoPopupBtn" aria-label="Tutup">×</button>
+      <h3 class="playful-heading" id="popupPhotoTitle">Riska Lestari</h3>
+      <img src="" alt="Foto Pop-up Riska" class="lightbox-img" id="popupPhotoImg" />
+      <p class="lightbox-caption" id="popupPhotoQuote"></p>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="count-on-me.mp3.mpeg" loop preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
